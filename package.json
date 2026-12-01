@@ -1,0 +1,12 @@
+{
+  "name": "shahid-muneer-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:cv": "node scripts/build-cv.mjs",
+    "preview": "node scripts/preview.mjs"
+  },
+  "devDependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}
