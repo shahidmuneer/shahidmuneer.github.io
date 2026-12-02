@@ -26,7 +26,8 @@ function entry(title,meta,body){text(title,{size:10.6,font:bold,gap:1,leading:13
 
 newPage('');
 text('Muhammad Shahid Muneer',{size:26,font:bold,gap:8});
-text('PhD researcher | Research assistant | Generative AI engineer',{size:10.5,color:blue,gap:7});
+text('PhD Student | Research Assistant | Generative AI Engineer',{size:10.5,color:blue,gap:4});
+text('Current: PhD Student, Sungkyunkwan University (Secure Machines Lab), Suwon, South Korea',{size:10,font:bold,color:ink,gap:7});
 text('Suwon, South Korea | +82 10 9749 2296 | Born 22 November 1996',{size:9,color:muted,gap:2});
 link('m.shahidmuneer88@gmail.com','mailto:m.shahidmuneer88@gmail.com');
 link('Google Scholar: aOz3PaoAAAAJ','https://scholar.google.com/citations?user=aOz3PaoAAAAJ');
@@ -35,18 +36,18 @@ link('LinkedIn: muhammad-shahid-muneer-825689119','https://www.linkedin.com/in/m
 section('Research profile');
 text('Applied research in multimodal deepfake detection, interpretable forgery localization, generative AI safety, and scalable vision-language systems. Experience connects academic research in South Korea with generative AI engineering for a US product team.',{size:10,gap:7});
 section('Education');
-entry('Sungkyunkwan University | Suwon, South Korea','Doctor of Engineering in Computer Science | In progress | GPA: 4.37/4.50','Research: deepfake detection, agentic AI, multimodal learning, and generative AI.');
+entry('PhD Student (current) | Sungkyunkwan University | Suwon, South Korea','Doctor of Engineering in Computer Science | In progress | GPA: 4.37/4.50','Research: deepfake detection, agentic AI, multimodal learning, and generative AI.');
 entry('Bahria University Islamabad, Lahore Campus','M.S. in Computer Science | Dec 2019 - Dec 2022 | GPA: 3.47/4.00','Thesis: Deepfake Prevention for Videos using Deep Learning and Encryption Techniques.');
 entry('COMSATS University Islamabad, Virtual Campus','B.S. in Software Engineering | Dec 2014 - Sep 2019 | GPA: 3.01/4.00','Islamabad, Pakistan.');
 section('Professional experience');
-entry('Research Assistant | Sungkyunkwan University','Mar 2024 - present | Suwon, South Korea','Multimodal deepfake detection and generation; autoencoders, vision-language models, and LLM correlation signals for detection.');
+entry('PhD Student and Research Assistant | Sungkyunkwan University','Mar 2024 - present | Suwon, South Korea','Multimodal deepfake detection and generation; autoencoders, vision-language models, and LLM correlation signals for detection.');
 entry('Backend Engineer, Generative AI | Akool.com','Mar 2022 - Mar 2024 | Part-time, remote | Los Angeles / Bay Area, USA','R&D for generative AI systems; computer vision pipelines and model training in Python.');
 entry('IT Assistant | Lahore High Court','Oct 2018 - Jan 2024 | Lahore, Pakistan','Operations and IT support for the Case Flow Management System.');
 entry('Software Engineer | Sessions Courts Khanewal','Oct 2015 - Dec 2018 | Khanewal, Pakistan','Developed court case-flow software, a centralized database and reporting pipeline, and an Android application.');
 entry('Software Developer | Upwork and Fiverr','Dec 2014 - Mar 2023 | Lahore, Pakistan','Freelance software development and web services.');
 
 newPage('Publications & manuscripts');
-text('11 papers listed | Conference submissions are explicitly identified.',{size:9.5,color:muted,gap:15});
+text('11 papers listed | Each record shows its venue and status (accepted, published or submitted).',{size:9.5,color:muted,gap:15});
 const html=fs.readFileSync('index.html','utf8');
 const articles=[...html.matchAll(/<article\b([^>]*class="paper-card[^\"]*"[^>]*)>([\s\S]*?)<\/article>/g)];
 if(articles.length!==11)throw new Error('Expected 11 publication records');
@@ -55,7 +56,7 @@ for(const [index,match] of articles.entries()){
   const title=clean(body.match(/<h3>([\s\S]*?)<\/h3>/)[1]);
   const authors=clean(body.match(/<p class="authors">([\s\S]*?)<\/p>/)[1]).split(' - ')[0];
   const venue=clean(body.match(/<span class="venue">([\s\S]*?)<\/span>/)[1]);
-  const status=match[1].includes('data-status="submission"')?'Conference submission':body.includes('Accepted')?'Accepted':venue.startsWith('PeerJ')?'Journal article':venue.startsWith('WDC')?'Workshop paper':'Conference paper';
+  const status=match[1].includes('data-status="submission"')?'Conference submission':(match[1].includes('data-status="accepted"')||body.includes('Accepted'))?'Accepted':venue.startsWith('PeerJ')?'Journal article':venue.startsWith('WDC')?'Workshop paper':'Conference paper';
   const first=match[1].includes('data-first="true"')?' | First author':'';
   text(`${index+1}. ${title}`,{size:10.1,font:bold,gap:2,leading:13.2});
   text(authors,{size:9.1,color:muted,gap:2,leading:12});
@@ -94,7 +95,7 @@ text('Dr. Iram Noreen | Bahria University Islamabad, Lahore Campus | iram.bulc@b
 
 for(const [index,p] of doc.getPages().entries()){
   p.drawLine({start:{x:M,y:37},end:{x:W-M,y:37},color:line,thickness:.65});
-  p.drawText('DECEMBER 1, 2026  |  MUHAMMAD SHAHID MUNEER',{x:M,y:23,font:regular,size:7,color:muted});
+  p.drawText('DECEMBER 2, 2026  |  MUHAMMAD SHAHID MUNEER',{x:M,y:23,font:regular,size:7,color:muted});
   p.drawText(`${index+1} / ${doc.getPageCount()}`,{x:W-M-22,y:23,font:regular,size:7,color:muted});
 }
 fs.writeFileSync('uploads/Cv_Shahid.pdf',await doc.save());
