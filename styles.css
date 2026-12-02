@@ -966,3 +966,48 @@ h1,h2,h3 {
   .section-heading h2 {
     font-size:20pt  }
 }
+
+/* Interaction and polish */
+.visually-hidden {
+  position:absolute;
+  width:1px;
+  height:1px;
+  overflow:hidden;
+  clip:rect(0 0 0 0);
+  white-space:nowrap}
+.paper-search {
+  position:relative;
+  display:block;
+  flex:1 1 260px;
+  max-width:360px}
+.paper-search input {
+  width:100%;
+  font:inherit;
+  font-size:.92rem;
+  color:var(--text);
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:9px 16px}
+.paper-search input::placeholder {
+  color:var(--muted)}
+.paper-search input:focus {
+  outline:none;
+  border-color:var(--accent);
+  box-shadow:0 0 0 3px rgba(36,89,166,.15)}
+.paper-card {
+  transition:background-color .3s ease}
+.paper-card:hover {
+  background-color:#fbfcfe}
+.paper-card[hidden] {
+  display:none}
+.js-reveal .reveal {
+  opacity:0;
+  transform:translateY(18px);
+  transition:opacity .7s ease, transform .7s ease}
+.js-reveal .reveal.is-visible {
+  opacity:1;
+  transform:none}
+
+.publication-toolbar {
+  flex-wrap:wrap}

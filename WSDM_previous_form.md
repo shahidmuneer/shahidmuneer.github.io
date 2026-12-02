@@ -1,0 +1,22 @@
+Student's first name*
+Muhammad Shahid 
+Student's last name*
+Muneer
+Student's SIGIR membership number*
+4919347
+Student's SIGWEB membership number*
+N/A
+Student's role in the work*
+Shahid was the first author of the paper. He led the project from ground up to execution of the idea. He came up with the initial research question and developed the model. The experiments and validation and manuscript preparation was done by Shahid. He showed strong dedication and unwearying commitments to complete this research.  This paper is core component of his research thesis of Ph.D. in Generalizable audio-visual deepfake detection. This shows his dedication, and devotion to long term research agendas.  
+
+Benefit*
+Shahid will present his first-author paper at a major international venue at a pivotal stage of his Ph.D. The paper on generalizable audio-visual deepfake detection is a core part of his thesis. WSDM 2027 offers expert feedback, plus tutorials and workshops on online learning, AI agents, and AI safety that match his next-stage plans toward adaptive, trustworthy AI. He will also build an international network that will support his future research career.
+
+Necessity*
+International travel to WSDM 2027 is costly, and a graduate student’s stipend and our lab’s funds do not fully cover registration, airfare, and lodging. Without this grant, Shahid’s in-person attendance would be difficult. The support would let him present his work and take full part in the conference.
+
+Prior awards*
+None
+
+
+List of accepted contributions * Please list your accepted contributions using this format [TYPE] [Title]. If you have more than one, please list them as a comma-separated list. Example: [REGULAR] [My paper is awesome], [WORKSHOP] [This paper is also awesome] [Full Paper] [Weighted Contrastive Learning for Robust Audio-Visual Deepfake Detection] Your role in the contributions * Please describe your role in the research you will present. How closely related is the paper to your own dissertation research? (up to 1,000 characters) Shahid was the primary researcher and first author, leading the project from the initial research question through method development, empirical validation, and manuscript preparation. He demonstrated strong intellectual ownership and research independence while incorporating feedback from his coauthors and advisor. This paper is a central study in his Ph.D. on generalizable audio visual deepfake detection. This anchors his long-term research agenda on trustworthy safe AI. Benefit * Describe how attending this conference will benefit you at this point in your career. Priority will be given to students who have clear and specific goals for attending the conference. (up to 1,000 characters) WSDM 2027 would be Shahid's an opportunity to present a first-author paper at a major international conference. The paper is a core study in his Ph.D. thesis on generalized audio visual deepfake detection. Feedback from researchers and exposure to tutorials and workshops on online learning, AI agents, and safety would help him extend this work toward real-world adaptive systems, build an international network, and define a clear next-stage research agenda in trustworthy AI. Prior awards * Have you ever received a SIGIR student travel grant in the past 2 years to attend any of the following conferences? Choose all that apply. 4/5 https://mail.google.com/mail/u/0/?ik=3d5c5c2565&view=pt&search=all&permthid=thread-f:1881477263600998155&simpl=msg-f:1881477263600…11/10/26, 10:30 PM성균관대학교 Mail - Thanks for filling out this form: WSDM 2027 Student Travel Grant Application SIGIR SIGIR-AP CIKM CHIIR ICTIR JCDL WSDM WWW ✓ None of the above Confirmation * ACM is unable to process payments that violate sanctions imposed by U.S. law. All awards are subject to approval by the ACM. There are many factors influencing the decision process, and the decision to grant or not to grant the travel award is final. I will NOT register before I hear about the decision, understanding that the registration fee will not reimbursed, and thus I need to wait until I receive a registration waiver code. I have read the above and agree with the terms. I am not eligible or do not agree with any of the terms. Create your own Google Form Does this form look suspicious? Report 5/5 https://mail.google.com/mail/u/0/?ik=3d5c5c2565&view=pt&search=all&permt

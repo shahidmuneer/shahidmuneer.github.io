@@ -21,7 +21,7 @@ function text(value, {size=10, font=regular, color=ink, gap=5, leading=size*1.43
 }
 function link(label,url){const start=y;text(label,{size:9,color:blue,gap:4});const annotation=doc.context.obj({Type:'Annot',Subtype:'Link',Rect:[M,start-2,M+regular.widthOfTextAtSize(label,9),start+10],Border:[0,0,0],A:{Type:'Action',S:'URI',URI:PDFString.of(url)}});const ref=doc.context.register(annotation);const annots=page.node.lookup(PDFName.of('Annots'));if(annots)annots.push(ref);else page.node.set(PDFName.of('Annots'),doc.context.obj([ref]));}
 function newPage(label){page=doc.addPage([W,H]);y=H-M;page.drawRectangle({x:M,y:H-28,width:32,height:3,color:blue});text(label?'MUHAMMAD SHAHID MUNEER':'CURRICULUM VITAE',{size:9,font:bold,color:muted,gap:8});if(label)text(label,{size:23,font:bold,gap:19});}
-function section(title){y-=7;text(title,{size:12,font:bold,color:blue,gap:5});page.drawLine({start:{x:M,y:y+3},end:{x:W-M,y:y+3},thickness:.65,color:line});y-=8;}
+function section(title){y-=4;text(title,{size:12,font:bold,color:blue,gap:4});page.drawLine({start:{x:M,y:y+3},end:{x:W-M,y:y+3},thickness:.65,color:line});y-=6;}
 function entry(title,meta,body){text(title,{size:10.6,font:bold,gap:1,leading:13});text(meta,{size:9,color:muted,gap:2,leading:12});text(body,{size:9.6,gap:6,leading:12.5});}
 
 newPage('');
@@ -31,10 +31,12 @@ text('Current: PhD Student, Sungkyunkwan University (Secure Machines Lab), Suwon
 text('Suwon, South Korea | +82 10 9749 2296 | Born 22 November 1996',{size:9,color:muted,gap:2});
 link('m.shahidmuneer88@gmail.com','mailto:m.shahidmuneer88@gmail.com');
 link('Google Scholar: aOz3PaoAAAAJ','https://scholar.google.com/citations?user=aOz3PaoAAAAJ');
+text('AAAI membership: 657313',{size:9,color:muted,gap:4});
 link('ACM author profile: 99661385046','https://dl.acm.org/profile/99661385046');
 link('LinkedIn: muhammad-shahid-muneer-825689119','https://www.linkedin.com/in/muhammad-shahid-muneer-825689119');
+link('Homepage: shahidmuneer.github.io','https://shahidmuneer.github.io');
 section('Research profile');
-text('Applied research in multimodal deepfake detection, interpretable forgery localization, generative AI safety, and scalable vision-language systems. Experience connects academic research in South Korea with generative AI engineering for a US product team.',{size:10,gap:7});
+text('Applied research in multimodal deepfake detection, interpretable forgery localization, generative AI safety, and scalable vision-language systems. Experience connects academic research in South Korea with generative AI engineering for a US product team.',{size:9.5,gap:4});
 section('Education');
 entry('PhD Student (current) | Sungkyunkwan University | Suwon, South Korea','Doctor of Engineering in Computer Science | In progress | GPA: 4.37/4.50','Research: deepfake detection, agentic AI, multimodal learning, and generative AI.');
 entry('Bahria University Islamabad, Lahore Campus','M.S. in Computer Science | Dec 2019 - Dec 2022 | GPA: 3.47/4.00','Thesis: Deepfake Prevention for Videos using Deep Learning and Encryption Techniques.');
@@ -90,6 +92,7 @@ text('Languages: Saraiki (native), Urdu (C2), English (C1), Korean (basic).',{si
 section('Certifications');
 text('Deep Learning Specialization | Coursera, Andrew Ng | 2022-2023.\nAdobe Illustrator Course | Fiverr.',{size:9.5,gap:5});
 section('References');
+text('Simon S. Woo, PhD | Advisor | Department of Computer Science and Engineering, DashLab, Sungkyunkwan University, South Korea | swoo@g.skku.edu',{size:9,gap:5});
 text('Leo Tsourides | AI/RL/ML Expert, MIT-affiliated labs / DeepHow | leo.tsourides@deephow.com',{size:9,gap:5});
 text('Dr. Iram Noreen | Bahria University Islamabad, Lahore Campus | iram.bulc@bahria.edu.pk',{size:9,gap:5});
 
